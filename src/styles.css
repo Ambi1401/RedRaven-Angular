@@ -1,0 +1,43 @@
+/*
+ * The original design lives in public/css and is used unchanged.
+ * Only what Angular itself needs goes here.
+ */
+
+/* component wrapper tags must not affect the layout */
+app-root,
+app-header,
+app-footer,
+app-home,
+app-sez,
+app-pipe,
+app-subsurface,
+app-sustainability,
+app-training,
+app-handheld,
+app-ert,
+app-geo,
+app-grt,
+app-georeader,
+app-gpr,
+app-details {
+  display: contents;
+}
+
+router-outlet {
+  display: none;
+}
+
+/* printing a single product sheet */
+.print-sheet {
+  display: none;
+}
+
+@media print {
+  body.printing > :not(.print-sheet) {
+    display: none !important;
+  }
+
+  body.printing > .print-sheet {
+    display: block;
+  }
+}

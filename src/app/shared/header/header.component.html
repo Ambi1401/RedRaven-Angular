@@ -1,0 +1,83 @@
+<header id="navigation" class="navbar-fixed-top navbar">
+
+        <div class="container">
+
+            <div class="navbar-header">
+
+                <!-- responsive nav button -->
+
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+
+                    <span class="sr-only">Toggle navigation</span>
+
+                    <i class="fa fa-bars fa-2x"></i>
+
+                </button>
+
+                <!-- /responsive nav button -->
+
+                <!-- logo -->
+
+                <a class="navbar-brand" routerLink="/">
+
+                    <h1 id="logo">
+
+                        <img class="logo" src="img/logo-white.png" alt="Red  Raven">
+
+                    </h1>
+
+                </a>
+
+                <!-- /logo -->
+
+            </div>
+
+            <!-- main nav -->
+
+            <nav class="collapse navbar-collapse navbar-right" role="navigation">
+
+                <ul id="nav" class="nav navbar-nav">
+
+                    <li><a class="nav-a" routerLink="/">Home</a></li>
+
+                    <li [class.current]="current() === 'sez'"><a class="nav-a" routerLink="/sez">Sez</a></li>
+
+                    <li [class.current]="current() === 'pipe'"><a class="nav-a" [class.current]="current() === 'pipe'" routerLink="/pipe">Pipe Health</a></li>
+
+                    <li [class.current]="current() === 'subsurface'"><a class="nav-a" routerLink="/subsurface">Sub Surface</a></li>
+
+                    <!--<li><a class="nav-a" href="#">Flood</a></li>-->
+
+                    <li [class.current]="current() === 'training'"><a class="nav-a" routerLink="/training">Training</a></li>
+
+                    <li><a class="nav-a" routerLink="/" fragment="contact">Contact</a></li>
+
+                    <li class="dropdown">
+
+                        <a class="dropdown-toggle" data-toggle="dropdown" role="button">Products <span class="caret"></span></a>
+
+                        <ul class="dropdown-menu">
+
+                            <li><a class="nav-a" routerLink="/ert">ERT &amp; IP Imaging</a></li>
+
+                            <li><a class="nav-a" routerLink="/handheld">RES/EC/SP</a></li>
+
+                            <li><a class="nav-a" routerLink="/geo">EM-I Profiling</a></li>
+
+                            <li><a class="nav-a" routerLink="/grt">3-D GPR</a></li>
+
+                            <li><a class="nav-a" routerLink="/georeader">Pavement Evaluation</a></li>
+
+                        </ul>
+
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <!-- /main nav -->
+
+        </div>
+
+    </header>

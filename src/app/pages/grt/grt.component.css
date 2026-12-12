@@ -1,0 +1,69 @@
+table {
+
+    color: #ddd;
+
+}
+
+
+
+/* Background-color of the odd rows */
+
+table tr:nth-child(odd) {
+
+    background-color: #323C50 !important;
+
+}
+
+
+
+/* Background-color of the even rows */
+
+table tr:nth-child(even) {
+
+    background-color: #2C3446 !important;
+
+}
+
+
+
+table th {
+
+    background-color: #1F2739 !important;
+
+    text-align: center;
+
+}
+
+
+
+.table-bordered th {
+
+    background-color: #d14545 !important;
+
+}
+
+
+
+.table-bordered tr th {
+
+    border: 1px solid #2C3446 !important;
+
+}
+
+
+
+.gpr-wrapper {
+
+    color: #fff;
+
+    font-size: 16px;
+
+}
+
+
+
+::marker {
+
+    color: red;
+
+}
